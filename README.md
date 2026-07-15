@@ -1,16 +1,72 @@
-## Hi there 👋
+# Hi, I'm Jayasree Narahari
 
-<!--
-**Jaya-1008/Jaya-1008** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**B.Tech Computer Science Engineering Student**
+I am passionate about building software, learning new technologies, and solving real-world problems through programming.
 
-Here are some ideas to get you started:
+## About Me
+- B.Tech Computer Science Engineering Student
+- Interested in Java and Web Development
+- Currently Learning:
+  - Machine Learning
+  - Artificial Intelligence & Robotics
+  - Foundations of Data Science
+- Goal: To become a skilled Software Engineer and build impactful applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Technical Skills
+
+### Programming Languages
+- Java
+- Python
+- C
+
+### Web Development
+- HTML
+- CSS
+- JavaScript
+
+### Database
+- MySQL
+
+### Tools
+- Git
+- GitHub
+- VS Code
+- IntelliJ IDEA
+
+## Featured Projects
+
+### 🚗 Find My Spot – Smart Parking Website
+A web-based smart parking application that allows users to view parking slots, reserve parking spaces, and simulate online payment.
+
+**Technologies Used**
+- HTML
+- CSS
+- JavaScript
+
+
+### ☕ Smart Parking System (Java)
+A Java-based application developed to simulate a smart parking management system using Object-Oriented Programming concepts.
+
+**Technologies Used**
+- Java
+
+
+## Currently Studying
+
+- Machine Learning
+- Computer Networks
+- Theory of Computation
+- Embedded Systems
+- Artificial Intelligence & Robotics
+- Foundations of Data Science
+
+
+## GitHub Goals
+
+- Build quality software projects
+- Learn new technologies
+- Contribute consistently
+- Improve programming skills
+
+
+Thank you for visiting my profile!
