@@ -68,5 +68,8 @@ A Java-based application developed to simulate a smart parking management system
 - Contribute consistently
 - Improve programming skills
 
+##  Connect with Me
+
+-  LinkedIn: www.linkedin.com/in/jayasree-narahari-4ab138323
 
 Thank you for visiting my profile!
