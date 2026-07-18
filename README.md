@@ -70,6 +70,6 @@ A Java-based application developed to simulate a smart parking management system
 
 ##  Connect with Me
 
--  LinkedIn: www.linkedin.com/in/jayasree-narahari-4ab138323
+-  LinkedIn: www.linkedin.com/in/jayasree-narahari
 
 Thank you for visiting my profile!
