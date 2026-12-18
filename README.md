@@ -12,7 +12,7 @@ I am passionate about software development, exploring new technologies, and solv
 - Interested in building practical projects and learning through hands-on experience
 - Goal: To become a skilled Software Engineer and build impactful applications.
 
-##  Technical Skills
+## Technical Skills
 
 ### Programming Languages
 - Java
@@ -48,31 +48,31 @@ A web-based smart parking application that allows users to view parking slot ava
 
 **Technologies:** HTML, CSS, JavaScript
 
-###  Smart Parking Management System (Java)
+### Smart Parking Management System (Java)
 
 A Java-based parking management application developed using Object-Oriented Programming concepts and a graphical user interface.
 
 **Technologies:** Java, Swing, OOP
 
-###  Python VLSM Network Allocation Simulator
+### Python VLSM Network Allocation Simulator
 
 A Python-based application that calculates Variable Length Subnet Masks (VLSM) and helps allocate IP address ranges based on department-specific host requirements.
 
 **Technologies:** Python, Tkinter, Computer Networks
 
-###  Autonomous Mobile Manipulator for Intelligent Waste Collection and Sorting
+### Autonomous Mobile Manipulator for Intelligent Waste Collection and Sorting
 
 A robotics simulation project focused on autonomous waste collection and sorting using a mobile manipulator in a simulated environment.
 
 **Technologies:** Robotics Simulation, Python
 
-###  Foundations of Data Science Projects
+### Foundations of Data Science Projects
 
 Hands-on projects involving data preprocessing, exploratory data analysis, data visualization, and machine learning experiments.
 
 **Technologies:** Python, Data Analysis, Machine Learning
 
-###  Machine Learning Projects
+### Machine Learning Projects
 
 Practical machine learning experiments involving classification, regression, model evaluation, and image classification.
 
@@ -97,6 +97,7 @@ Practical machine learning experiments involving classification, regression, mod
 
 ## Connect with Me
 
+- **Portfolio:** [jaya-1008.github.io/jayasree-portfolio](https://jaya-1008.github.io/jayasree-portfolio/)
 - **LinkedIn:** [linkedin.com/in/jayasree-narahari](https://www.linkedin.com/in/jayasree-narahari/)
 - **GitHub:** [github.com/Jaya-1008](https://github.com/Jaya-1008)
 
